@@ -66,7 +66,7 @@ uv run horizon --help
 
 Horizon cannot natively cover Kickstarter, Amazon, or YouTube. For those sources, use live web search/browsing and apply the same deduplication, ranking, and evidence standards.
 
-If Horizon AI scoring or X/Twitter scraping is blocked by missing `OPENAI_API_KEY`, `APIFY_TOKEN`, or cookies, continue with web verification and label the method as Horizon-style filtering rather than a native Horizon run.
+If Horizon AI scoring or X/Twitter scraping is blocked by a missing configured provider key such as `MINIMAX_API_KEY`, missing `APIFY_TOKEN`, or missing cookies, continue with web verification and label the method as Horizon-style filtering rather than a native Horizon run.
 
 ## Output Format
 
