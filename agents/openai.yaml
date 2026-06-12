@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI Product Radar"
+  short_description: "Daily AI hardware product radar"
+  default_prompt: "Use $ai-product-radar-skill to generate today's AI hardware and product radar."
+policy:
+  allow_implicit_invocation: true
